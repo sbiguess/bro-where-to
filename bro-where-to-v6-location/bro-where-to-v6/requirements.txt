@@ -1,0 +1,10 @@
+streamlit>=1.50
+requests
+python-dotenv
+google-genai
+pandas
+pydeck
+Unidecode
+fpdf2
+pytest
+streamlit-js-eval
